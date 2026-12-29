@@ -107,9 +107,7 @@ implicit none
   rv0(:) = params(7:6+nt,0)
 
   if ( flag(0) ) P(:) = 1.d1**params(1,:)
-  if (flag(1)) then
-    if ( any(e > small) .or. any(w > small) ) call ewto(e,w,e,w,npl)
-  end if
+  if (flag(1)) call ewto(e,w,e,w,npl)
   if ( flag(2) ) k(:) = 1.d1**params(4,:)
   if ( flag(3) ) rv0(:) = 1.d1**params(7:6+nt,0)
 
