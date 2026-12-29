@@ -422,10 +422,8 @@ implicit none
   i   = pars(4,:)
   a   = pars(5,:)
 
-  if (flag(0)) P = 1.d0**pars(1,:)
-  if (flag(1)) then
-    if ( any(e > small) .or. any(w > small) ) call ewto(e,w,e,w,npl)
-  end if
+  if (flag(0)) P = 1.d1**pars(1,:)
+  if (flag(1)) call ewto(e,w,e,w,npl)
   if (flag(3)) call rhotoa(a(0),P(:),a(:),npl)
   if (flag(2)) call btoi(i,a,e,w,i,npl)
 
