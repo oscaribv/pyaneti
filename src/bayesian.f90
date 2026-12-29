@@ -147,8 +147,8 @@ implicit none
   kernel_rv = kernels(1:3)
   kernel_tr = kernels(4:6)
 
-  pk_rv = pars(skrv:skrv+np_rv)
-  pk_tr = pars(sktr:sktr+np_tr)
+  pk_rv = pars(skrv:skrv+np_rv-1)
+  pk_tr = pars(sktr:sktr+np_tr-1)
 
   !Let us calculate chi2
   chi2_rv = 0.d0
