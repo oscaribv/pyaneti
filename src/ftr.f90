@@ -422,7 +422,7 @@ implicit none
   i   = pars(4,:)
   a   = pars(5,:)
 
-  if (flag(0)) P = 1.d0**pars(1,:)
+  if (flag(0)) P = 1.d1**pars(1,:)
   if (flag(1)) then
     if ( any(e > small) .or. any(w > small) ) call ewto(e,w,e,w,npl)
   end if
